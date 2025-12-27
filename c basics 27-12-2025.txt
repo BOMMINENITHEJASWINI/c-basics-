@@ -1,0 +1,27 @@
+variables.c
+#include <stdio.h>
+int main() {
+    int age = 20;
+    printf("Age is %d", age);
+    return 0;
+}
+
+
+if_else.c
+#include <stdio.h>
+int main() {
+    int age = 18;
+    if(age >= 18)
+        printf("Eligible to vote");
+    else
+        printf("Not eligible");
+    return 0;
+}
+loop.c
+#include <stdio.h>
+int main() {
+    int i;
+    for(i = 1; i <= 5; i++)
+        printf("Hello\n");
+    return 0;
+}
